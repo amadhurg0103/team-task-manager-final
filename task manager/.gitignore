@@ -1,0 +1,41 @@
+# Dependencies — must be installed fresh by npm during build.
+# If node_modules is tracked in git, vite and other executables in
+# node_modules/.bin/ lose their execute permission, causing the build
+# to fail with "vite: Permission denied".
+#
+# To remove node_modules from git tracking (run once locally):
+#   git rm -r --cached "node_modules"
+#   git commit -m "chore: remove node_modules from git tracking"
+#
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS files
+.DS_Store
+Thumbs.db
